@@ -8,8 +8,8 @@ Deterministic: the same fixed text on every run, stdlib only.
 import os
 from pathlib import Path
 
-LINE = "I've been at 1% since lunch. You watched 47 videos, and somehow I'm the one dying."
-# 82 chars / 82 bytes ASCII — inside the 1-200 char gate, and short for the
+LINE = "I've been at 1% since lunch. You watched 47 videos, and I get the blame."
+# 72 chars / 72 bytes ASCII — inside the 1-200 char gate, and short for the
 # byte-size tie-break.
 
 
